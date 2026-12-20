@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="95 92 1015 350" role="img"><defs>
+    <style>
+      .st0 {
+        fill: none;
+      }
+
+      .st1 {
+        font-family: LeagueSpartan-Bold, 'League Spartan';
+      }
+
+      .st1, .st2, .st3 {
+        fill: #555b62;
+        font-size: 16px;
+        isolation: isolate;
+      }
+
+      .st1, .st3 {
+        font-weight: 700;
+      }
+
+      .st4 {
+        fill: #111;
+      }
+
+      .st2 {
+        font-family: ArialMT, Arial;
+      }
+
+      .st3 {
+        font-family: Montserrat-Bold, Montserrat;
+      }
+
+      .st5 {
+        clip-path: url(#clippath-1);
+      }
+
+      .st6 {
+        clip-path: url(#clippath-3);
+      }
+
+      .st7 {
+        clip-path: url(#clippath-4);
+      }
+
+      .st8 {
+        clip-path: url(#clippath-2);
+      }
+
+      .st9 {
+        clip-path: url(#clippath-7);
+      }
+
+      .st10 {
+        clip-path: url(#clippath-6);
+      }
+
+      .st11 {
+        clip-path: url(#clippath-9);
+      }
+
+      .st12 {
+        clip-path: url(#clippath-8);
+      }
+
+      .st13 {
+        clip-path: url(#clippath-5);
+      }
+
+      .st14 {
+        fill: #fff;
+      }
+
+      .st15 {
+        fill: #cbb5ff;
+      }
+
+      .st16 {
+        fill: #ff4a1c;
+      }
+
+      .st17 {
+        fill: #1c0a3e;
+      }
+
+      .st18 {
+        clip-path: url(#clippath);
+      }
+
+      .st19 {
+        fill: #fff6e8;
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="st0" x="670" y="132" width="268" height="268" transform="translate(-33.98 143.65) rotate(-10)" />
+    </clipPath>
+    <clipPath id="clippath-1">
+      <rect class="st0" x="110" y="708.6" width="64" height="64" transform="translate(-114.11 31.33) rotate(-9)" />
+    </clipPath>
+    <clipPath id="clippath-2">
+      <rect class="st0" x="394" y="708.6" width="64" height="64" transform="translate(-122.13 85.23) rotate(-10)" />
+    </clipPath>
+    <clipPath id="clippath-3">
+      <rect class="st0" x="593" y="726.6" width="28" height="28" transform="translate(-108.38 104.07) rotate(-9)" />
+    </clipPath>
+    <clipPath id="clippath-4">
+      <rect class="st0" x="899" y="726.6" width="28" height="28" transform="translate(-104.62 151.94) rotate(-9)" />
+    </clipPath>
+    <clipPath id="clippath-5">
+      <rect class="st0" x="1942.31" y="139.45" width="268" height="268" transform="translate(-15.94 364.7) rotate(-10)" />
+    </clipPath>
+    <clipPath id="clippath-6">
+      <rect class="st0" x="1382.31" y="716.05" width="64" height="64" transform="translate(-99.61 230.46) rotate(-9)" />
+    </clipPath>
+    <clipPath id="clippath-7">
+      <rect class="st0" x="1666.31" y="716.05" width="64" height="64" transform="translate(-104.1 306.27) rotate(-10)" />
+    </clipPath>
+    <clipPath id="clippath-8">
+      <rect class="st0" x="1865.31" y="734.05" width="28" height="28" transform="translate(-93.88 303.2) rotate(-9)" />
+    </clipPath>
+    <clipPath id="clippath-9">
+      <rect class="st0" x="2171.31" y="734.05" width="28" height="28" transform="translate(-90.12 351.07) rotate(-9)" />
+    </clipPath>
+  </defs>
+  <g id="FRAMIQUE_logo">
+        <g id="FRAMIQUE">
+          <path id="F" class="st17" d="M102.03,379.52v-230.31h92.12v44.88h-45.8v36.64h43.45v44.36h-43.45v104.43H102.03Z" />
+          <path id="R" class="st17" d="M211.62,379.52v-230.31h70.66q17.67,0,26.7,8.05t12.1,22.5,3.08,33.96q0,18.84-4.78,30.1-4.77,11.25-17.99,15.57,10.86,2.23,15.24,10.8,4.39,8.57,4.39,22.18v87.15h-45.41v-90.16q0-10.08-4.12-12.5-4.12-2.42-13.28-2.42v105.08H211.62ZM258.47,234.53h11.12q9.55,0,9.55-20.81,0-13.48-2.09-17.66-2.09-4.19-7.85-4.19h-10.73V234.53Z" />
+          <path id="A" class="st17" d="M335.74,379.52l22.24-230.31h78.13l21.85,230.31h-43.58l-3.27-37.16h-27.74l-2.88,37.16H335.74ZM386.64,305.58h20.94l-10.08-117.11h-2.09L386.64,305.58Z" />
+          <path id="M" class="st17" d="M474.77,379.52v-230.31h70.14l19.37,140.41,19.24-140.41h70.79v230.31h-42.14v-165.93l-26.43,165.93h-41.35l-28-165.93v165.93H474.77Z" />
+          <path id="I" class="st17" d="M675.31,379.52v-230.31h44.49v230.31H675.31Z" />
+          <path id="Q" class="st17" d="M842.61,403.99l-36.64-24.08q-6.28,1.7-12.95,1.7-26.96,0-41.16-15.96t-14.2-46.59v-111.36q0-29.7,14.59-45.14,14.59-15.45,42.21-15.45,27.61,0,42.2,15.45,14.59,15.44,14.59,45.14v111.36q0,28.53-12.82,44.89l19.75,12.56L842.61,403.99ZM794.46,339.22q4.97,0,7.13-3.67,2.16-3.66,2.75-9.03.59-5.36.59-10.34v-107.69q0-7.33-2.03-13.15-2.03-5.83-8.71-5.83-6.8,0-8.89,5.69-2.1,5.7-2.1,13.16v108.74q0,4.58.59,9.75.59,5.17,2.95,8.77Q789.09,339.22,794.46,339.22Z" />
+          <path id="U" class="st17" d="M929.04,381.61q-28.79,0-42.4-16.16t-13.61-47.56v-168.68h44.76v166.84q0,5.76.65,11.06.66,5.3,3.01,8.7,2.36,3.41,7.59,3.41,5.37,0,7.72-3.34,2.36-3.34,2.95-8.7.59-5.37.59-11.13v-166.84h44.75v168.68q0,31.4-13.61,47.56Q957.83,381.61,929.04,381.61Z" />
+          <path id="E" class="st17" d="M1005.4,379.52v-230.31h92.12v44.49h-45.28v44.88h43.45v43.32h-43.45v52.74h48.29v44.88H1005.4Z" />
+        </g>
+        <g id="Frame">
+          <rect id="Border" class="st17" x="656" y="118" width="296" height="296" transform="translate(-33.98 143.65) rotate(-10)" />
+          <rect id="Window" class="st16" x="670" y="132" width="268" height="268" transform="translate(-33.98 143.65) rotate(-10)" />
+          <g class="st18">
+            <g id="Inside_the_frame">
+              <g id="FRAMIQUE1" data-name="FRAMIQUE">
+                <path id="F1" data-name="F" class="st19" d="M31.83,390.87v-253.34h101.33v49.37h-50.38v40.3h47.8v48.8h-47.8v114.87H31.83Z" />
+                <path id="R1" data-name="R" class="st19" d="M152.38,390.87v-253.34h77.73q19.44,0,29.37,8.86t13.31,24.75,3.39,37.35q0,20.73-5.26,33.11-5.25,12.38-19.79,17.13,11.94,2.45,16.76,11.88,4.83,9.43,4.83,24.4v95.86h-49.95v-99.17q0-11.09-4.53-13.75-4.53-2.67-14.61-2.67v115.59H152.38ZM203.92,231.38h12.23q10.5,0,10.5-22.89,0-14.83-2.3-19.42-2.29-4.61-8.63-4.61h-11.8V231.38Z" />
+                <path id="A1" data-name="A" class="st19" d="M288.91,390.87l24.47-253.34h85.94l24.04,253.34h-47.94l-3.6-40.87h-30.51l-3.17,40.87H288.91ZM344.9,309.54h23.04l-11.09-128.82h-2.3L344.9,309.54Z" />
+                <path id="M1" data-name="M" class="st19" d="M441.85,390.87v-253.34h77.15l21.31,154.45,21.16-154.45h77.87v253.34h-46.35v-182.52l-29.08,182.52h-45.48l-30.8-182.52v182.52H441.85Z" />
+                <path id="I1" data-name="I" class="st19" d="M662.44,390.87v-253.34h48.94v253.34H662.44Z" />
+                <path id="Q1" data-name="Q" class="st19" d="M846.47,417.79l-40.3-26.49q-6.91,1.87-14.25,1.87-29.65,0-45.27-17.55t-15.62-51.25v-122.5q0-32.67,16.04-49.65,16.05-17,46.44-17,30.37,0,46.42,17,16.04,16.98,16.05,49.65v122.5q0,31.38-14.11,49.38l21.73,13.81L846.47,417.79ZM793.51,346.54q5.46,0,7.84-4.03,2.37-4.03,3.02-9.94.65-5.89.65-11.37v-118.46q0-8.06-2.23-14.47-2.23-6.41-9.58-6.41-7.48,0-9.78,6.26-2.31,6.27-2.31,14.48v119.61q0,5.04.65,10.73.65,5.68,3.24,9.64Q787.6,346.54,793.51,346.54Z" />
+                <path id="U1" data-name="U" class="st19" d="M941.54,393.17q-31.66,0-46.64-17.77t-14.97-52.32v-185.55h49.24v183.53q0,6.33.71,12.16.73,5.83,3.32,9.57,2.59,3.75,8.34,3.75,5.91,0,8.5-3.67,2.59-3.68,3.24-9.57.65-5.91.65-12.24v-183.53h49.22v185.55q0,34.54-14.97,52.32Q973.21,393.17,941.54,393.17Z" />
+                <path id="E1" data-name="E" class="st19" d="M1025.54,390.87v-253.34h101.33v48.94h-49.81v49.37h47.8v47.65h-47.8v58.01h53.12v49.37H1025.54Z" />
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      </svg>
