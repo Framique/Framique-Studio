@@ -1,8 +1,8 @@
 # framique.io
 
-The FRAMIQUE website: Frame Editor and FrameFlow.
+The FRAMIQUE website: Frame Editor and FrameFlow. This repository is private.
 
-- `index.html` is the whole site (one page).
-- `assets/` holds the FRAMIQUE logo, app icon and tagline.
+- `site/` is everything that goes online: `index.html` (the whole one-page site) and `assets/` (logo, app icon, tagline).
+- Anything outside `site/`, like this file, stays private.
 
-It is served with GitHub Pages from the `main` branch.
+Hosted with Cloudflare Pages: build command none, build output directory `site`, production branch `main`.
