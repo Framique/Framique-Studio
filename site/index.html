@@ -1081,7 +1081,7 @@ grid('ff',[
  ['music','Video and audio','Convert video, pull the audio out of a clip, or convert audio files on their own.'],
  ['film','Editing formats','ProRes for smooth editing, H.264 for sharing and HEVC for smaller files, with WAV and MP3 for audio.'],
  ['folder','Choose where files go','Save next to the originals or in a folder you pick, with clear file names.'],
- ['dl','Video downloader','Paste a YouTube or other video link and save it in up to 8K, or as an MP3. FrameFlow asks where to save it and can send it straight to Convert.'],
+ ['dl','Video downloader','Paste a YouTube or other video link and save it in up to 8K, or as an MP3. You name the file and choose where to save it, and it can go straight to Convert.'],
  ['proxy','Editing proxies','Make light ProRes Proxy or H.264 MP4 proxies that keep the original file names, with the clip name and a small logo shown on the picture. Normal conversions stay clean.'],
  ['laptop','Mac and Windows','A native app for both, with the same features on each.']
 ]);
@@ -1090,7 +1090,7 @@ $('log').innerHTML=[['Frame Editor','Testing','The editor works end to end. We\'
  .map(([n,t,d,at])=>`<div class="tr-row"><b>${n}</b><span class="st-tag">${t}</span><p>${d}</p><div class="track" role="img" aria-label="${n}: stage ${at+1} of 5, ${t}">${stages.map((_,i)=>`<i class="${i<at?'on':i===at?'now':''}"></i>`).join('')}</div><div class="tl" aria-hidden="true">${stages.map(s=>`<span>${s}</span>`).join('')}</div></div>`).join('');
 $('rm').innerHTML=[
  ['Now','In progress',[['Frame Editor','Testing how finished cuts arrive inside Premiere Pro, with every edit in place.'],['FrameFlow','Out now for Mac and Windows. Download it from the FrameFlow section.']]],
- ['Next','Coming up',[['Frame Editor','Wider testing on real podcasts and interviews, in Telugu and English.'],['FrameFlow','Signed installers so Mac and Windows open FrameFlow without a warning. Updates arrive inside the app through Settings, Updates.']]],
+ ['Next','Coming up',[['Frame Editor','Wider testing on real podcasts and interviews, in Telugu and English.'],['FrameFlow','Signed installers so Mac and Windows open FrameFlow without a warning. A pop-up tells you when a new version arrives.']]],
  ['Later','Planned',[['Frame Editor','First public release.'],['FrameFlow','More camera presets.']]]
 ].map(([h,t,items])=>`<div class="col"><div class="ch"><b>${h}</b><span>${t}</span></div>${items.map(([a,d])=>`<div class="it"><h4>${a}</h4><p>${d}</p></div>`).join('')}</div>`).join('');
 const qs=[
