@@ -557,6 +557,29 @@ mark{background:#fde68a;color:inherit;border-radius:3px;padding:0 1px}
 
 ::selection{background:#1c0a3e;color:#fff}
 .cover ::selection,.wt-stage ::selection,.back ::selection,.fres ::selection,footer ::selection{background:#6d3fe0;color:#fff}
+/* account window for downloads */
+.dlc-acct{font-size:13px;color:rgba(255,255,255,.7);margin-top:6px}
+.dlc-acct button{font:inherit;background:none;border:0;color:#cbb5ff;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:0}
+.dlc-acct button:hover{color:#fff}
+.dlb .lk{flex:none;width:16px;height:16px;opacity:.7}
+.acct{margin:auto;border:0;padding:0;border-radius:22px;width:min(420px,calc(100vw - 32px));background:#fff;color:var(--text);box-shadow:0 40px 80px -30px rgba(28,10,62,.55)}
+.acct::backdrop{background:rgba(28,10,62,.55);backdrop-filter:blur(3px)}
+.acct form{padding:clamp(24px,5vw,36px)}
+.acct .x{position:absolute;top:14px;right:14px;width:36px;height:36px;border-radius:50%;border:0;background:var(--panel);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.acct .k{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+.acct h2{font-size:28px;margin-top:6px}
+.acct .why{color:var(--mute);font-size:14px;margin-top:6px}
+.acct label{display:block;font-size:13px;font-weight:500;color:var(--ink);margin-top:14px}
+.acct input{display:block;width:100%;margin-top:6px;min-height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--line2);background:#fff;font:inherit;color:var(--ink)}
+.acct input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.acct .go{display:flex;width:100%;justify-content:center;align-items:center;margin-top:20px;min-height:46px;border-radius:999px;border:0;background:var(--ink);color:#fff;font:inherit;font-weight:500;cursor:pointer}
+.acct .go:hover{background:#2d1a5a}.acct .go:disabled{opacity:.6;cursor:default}
+.acct .msg{min-height:1.4em;margin-top:12px;font-size:14px;color:var(--accent-ink)}
+.acct .msg.ok{color:#13795b}
+.acct .alt{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:6px;font-size:14px}
+.acct .alt button{font:inherit;background:none;border:0;color:var(--accent3);cursor:pointer;padding:0;text-decoration:underline;text-underline-offset:3px}
+.acct .alt button:disabled{color:var(--mute);cursor:default;text-decoration:none}
+.acct [hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -938,9 +961,10 @@ mark{background:#fde68a;color:inherit;border-radius:3px;padding:0 1px}
       </div>
     </div>
     <div class="dlc-btns">
-      <a class="dlb" data-os="mac-arm" href="https://github.com/Framique/FrameFlow-Downloads/releases/latest/download/FrameFlow-0.6.8.1.dmg"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg><span><b>Mac with Apple chip</b><small>M1 or newer · .dmg</small></span><em>Suggested for you</em></a>
-      <a class="dlb" data-os="win" href="https://github.com/Framique/FrameFlow-Downloads/releases/latest/download/FrameFlow-0.6.8.1.exe"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg><span><b>Windows</b><small>Windows PC · setup .exe</small></span><em>Suggested for you</em></a>
-      <a class="dlc-all" href="https://github.com/Framique/FrameFlow-Downloads/releases/latest" target="_blank" rel="noopener">All files and version notes on GitHub ↗</a>
+      <a class="dlb" data-dl data-os="mac-arm" href="https://github.com/Framique/FrameFlow-Downloads/releases/latest/download/FrameFlow-0.6.8.1.dmg"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg><span><b>Mac with Apple chip</b><small>M1 or newer · .dmg</small></span><em>Suggested for you</em><svg class="lk" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></a>
+      <a class="dlb" data-dl data-os="win" href="https://github.com/Framique/FrameFlow-Downloads/releases/latest/download/FrameFlow-0.6.8.1.exe"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg><span><b>Windows</b><small>Windows PC · setup .exe</small></span><em>Suggested for you</em><svg class="lk" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></a>
+      <p class="dlc-acct" id="dl-acct">Downloads need a free FrameFlow account: the same one you use in the app.</p>
+      <a class="dlc-all" data-dl href="https://github.com/Framique/FrameFlow-Downloads/releases/latest" target="_blank" rel="noopener">All files and version notes on GitHub ↗</a>
     </div>
   </div>
 
@@ -1083,5 +1107,21 @@ mark{background:#fde68a;color:inherit;border-radius:3px;padding:0 1px}
 </footer>
 
 <script src="/assets/site.js?v=2" defer></script>
+<dialog class="acct" id="acct" aria-labelledby="acct-t">
+  <form id="acct-f" novalidate>
+    <button class="x" type="button" id="acct-x" aria-label="Close">×</button>
+    <span class="k">FrameFlow account</span>
+    <h2 id="acct-t">Sign in to download</h2>
+    <p class="why" id="acct-why">Use the same account as in the FrameFlow app. New here? Create one: it's free.</p>
+    <label id="l-name" hidden>Username<input id="a-name" autocomplete="nickname" maxlength="40"></label>
+    <label id="l-email">Email<input id="a-email" type="email" autocomplete="email" required></label>
+    <label id="l-code" hidden>Code from the email<input id="a-code" inputmode="numeric" autocomplete="one-time-code" maxlength="10"></label>
+    <label id="l-pass">Password<input id="a-pass" type="password" autocomplete="current-password" minlength="6" required></label>
+    <button class="go" id="a-go" type="submit">Sign in</button>
+    <div class="msg" id="a-msg" role="alert"></div>
+    <div class="alt"><button type="button" id="a-switch">Create an account</button><button type="button" id="a-forgot">Forgot password?</button></div>
+  </form>
+</dialog>
+<script src="/assets/account.js" defer></script>
 </body>
 </html>
