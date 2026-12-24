@@ -57,7 +57,7 @@ $('rm').innerHTML=[
 const qs=[
  ['What is the difference between the two apps?','Frame Editor cuts your recordings: it removes silences and filler words and sends the edit to Premiere Pro. FrameFlow converts files from one format to another. Many people will use FrameFlow first, then edit in Frame Editor.'],
  ['Do I need Premiere Pro?','Frame Editor is built to hand its cut to Premiere Pro, so you\'ll want it for the finishing work. FrameFlow doesn\'t need any other app.'],
- ['Which computers do they run on?','Frame Editor runs on a recent Mac, and Apple silicon works best because transcription runs on your own computer. FrameFlow runs on both macOS and Windows.'],
+ ['Which computers do they run on?','Frame Editor runs on a recent Mac, and Apple silicon works best because transcription runs on your own computer. FrameFlow runs on Macs with an Apple chip (M1 or newer) and on Windows PCs.'],
  ['Do I need an account for FrameFlow?','Yes. It is free. You sign in with your email, and you can reset your password or delete your account from inside the app.'],
  ['Are my files uploaded anywhere?','No. Transcription, cutting and conversion all happen on your own computer.'],
  ['Does Frame Editor work with Telugu?','Yes. It transcribes Telugu, English, and the two mixed together.'],
@@ -225,8 +225,8 @@ document.querySelectorAll('.wt').forEach(box=>{
  if(os==='win')mark('win');
  else if(os==='mac'){
   let arm=null;try{const gl=document.createElement('canvas').getContext('webgl');const d=gl&&gl.getExtension('WEBGL_debug_renderer_info');const r=d?gl.getParameter(d.UNMASKED_RENDERER_WEBGL):'';if(/Apple M|Apple GPU/i.test(r))arm=true;else if(/Intel/i.test(r))arm=false}catch(e){}
-  if(navigator.userAgentData&&navigator.userAgentData.getHighEntropyValues)navigator.userAgentData.getHighEntropyValues(['architecture']).then(v=>mark(v.architecture==='arm'?'mac-arm':'mac-intel')).catch(()=>mark(arm===false?'mac-intel':'mac-arm'));
-  else mark(arm===false?'mac-intel':'mac-arm');
+  if(navigator.userAgentData&&navigator.userAgentData.getHighEntropyValues)navigator.userAgentData.getHighEntropyValues(['architecture']).then(v=>{if(v.architecture==='arm')mark('mac-arm')}).catch(()=>{if(arm!==false)mark('mac-arm')});
+  else if(arm!==false)mark('mac-arm');
  }
 }
 
