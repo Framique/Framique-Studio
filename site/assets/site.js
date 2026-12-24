@@ -287,3 +287,12 @@ document.querySelectorAll('.wt').forEach(box=>{
    }).catch(()=>{});
  }
 }
+
+/* Visit and download totals for the FRAMIQUE admin panel. Only adds one to today's total:
+   no cookies and nothing about the visitor. Counted once per browser tab, on the real address only. */
+if(location.hostname==='framiquestudio.com'&&!navigator.webdriver&&!navigator.globalPrivacyControl){
+ const count=what=>fetch('https://feqyjlhpyiiyzmyrktnu.supabase.co/rest/v1/rpc/count_site',{method:'POST',keepalive:true,credentials:'omit',referrerPolicy:'no-referrer',headers:{apikey:'sb_publishable_b3Sn80nJAFEKhh8uyJdTtA_8mY8CmRN','Content-Type':'application/json'},body:JSON.stringify({what})}).catch(()=>{});
+ let seen=false;try{seen=sessionStorage.getItem('counted')==='1';sessionStorage.setItem('counted','1')}catch(e){}
+ if(!seen)count('visit');
+ document.addEventListener('click',e=>{const a=e.target.closest('#ff-download a');if(a)count({'mac-arm':'mac',win:'windows'}[a.dataset.os]||'github')});
+}

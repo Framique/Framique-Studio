@@ -24,4 +24,4 @@ Every change saved to `main` goes live by itself.
 
 ## Security rules
 
-`site/_headers` only lets the page run its own script (`assets/site.js`), plus Cloudflare's visitor counter (Web Analytics), and load its own files. The other outside address it may read is the FrameFlow release file on `raw.githubusercontent.com`, for the "What's new" box. If you add a script, font or picture from another website, add its address to the `Content-Security-Policy` line, or it will be blocked.
+`site/_headers` only lets the page run its own script (`assets/site.js`), plus Cloudflare's visitor counter (Web Analytics), and load its own files. The other outside addresses it may use are the FrameFlow release file on `raw.githubusercontent.com`, for the "What's new" box, and the FRAMIQUE database (`supabase.co`), which adds up daily visits and download clicks for the admin panel. If you add a script, font or picture from another website, add its address to the `Content-Security-Policy` line, or it will be blocked.
