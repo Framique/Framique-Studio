@@ -205,18 +205,6 @@ document.querySelectorAll('.wt').forEach(box=>{
  new IntersectionObserver(es=>es.forEach(e=>{const was=visible;visible=e.isIntersecting;if(visible&&!was&&playing)set(0);run()}),{threshold:.45}).observe(box);
 });
 
-/* logo: the orange frame follows the mouse like a magnifier */
-{
- const a=$('hdr-logo'),sv=a.querySelector('svg'),els=[...sv.querySelectorAll('.fqmove')],base=els.map(e=>e.getAttribute('transform'));
- let cur=0,goal=0,raf=0;
- const draw=()=>{cur+=(goal-cur)*.16;if(Math.abs(goal-cur)<.3)cur=goal;els.forEach((e,k)=>e.setAttribute('transform',`translate(${cur.toFixed(1)} 0) `+base[k]));raf=cur===goal?0:requestAnimationFrame(draw)};
- const go=v=>{goal=v;if(!raf)raf=requestAnimationFrame(draw)};
- if(!reduce){
-  a.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const r=sv.getBoundingClientRect();const x=95+(e.clientX-r.left)/r.width*1015;go(Math.max(-660,Math.min(250,x-804)))});
-  a.addEventListener('pointerleave',()=>go(0));
- }
-}
-
 /* Downloads: suggest the file for this computer */
 {
  const ua=navigator.userAgent,pl=(navigator.userAgentData&&navigator.userAgentData.platform)||navigator.platform||'';

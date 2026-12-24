@@ -1,141 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="56 666.6 148 148" role="img"><defs>
-    <style>
-      .st0 {
-        fill: none;
-      }
-
-      .st1 {
-        font-family: LeagueSpartan-Bold, 'League Spartan';
-      }
-
-      .st1, .st2, .st3 {
-        fill: #555b62;
-        font-size: 16px;
-        isolation: isolate;
-      }
-
-      .st1, .st3 {
-        font-weight: 700;
-      }
-
-      .st4 {
-        fill: #111;
-      }
-
-      .st2 {
-        font-family: ArialMT, Arial;
-      }
-
-      .st3 {
-        font-family: Montserrat-Bold, Montserrat;
-      }
-
-      .st5 {
-        clip-path: url(#clippath-1);
-      }
-
-      .st6 {
-        clip-path: url(#clippath-3);
-      }
-
-      .st7 {
-        clip-path: url(#clippath-4);
-      }
-
-      .st8 {
-        clip-path: url(#clippath-2);
-      }
-
-      .st9 {
-        clip-path: url(#clippath-7);
-      }
-
-      .st10 {
-        clip-path: url(#clippath-6);
-      }
-
-      .st11 {
-        clip-path: url(#clippath-9);
-      }
-
-      .st12 {
-        clip-path: url(#clippath-8);
-      }
-
-      .st13 {
-        clip-path: url(#clippath-5);
-      }
-
-      .st14 {
-        fill: #fff;
-      }
-
-      .st15 {
-        fill: #cbb5ff;
-      }
-
-      .st16 {
-        fill: #ff4a1c;
-      }
-
-      .st17 {
-        fill: #1c0a3e;
-      }
-
-      .st18 {
-        clip-path: url(#clippath);
-      }
-
-      .st19 {
-        fill: #fff6e8;
-      }
-    </style>
-    <clipPath id="clippath">
-      <rect class="st0" x="670" y="132" width="268" height="268" transform="translate(-33.98 143.65) rotate(-10)" />
-    </clipPath>
-    <clipPath id="clippath-1">
-      <rect class="st0" x="110" y="708.6" width="64" height="64" transform="translate(-114.11 31.33) rotate(-9)" />
-    </clipPath>
-    <clipPath id="clippath-2">
-      <rect class="st0" x="394" y="708.6" width="64" height="64" transform="translate(-122.13 85.23) rotate(-10)" />
-    </clipPath>
-    <clipPath id="clippath-3">
-      <rect class="st0" x="593" y="726.6" width="28" height="28" transform="translate(-108.38 104.07) rotate(-9)" />
-    </clipPath>
-    <clipPath id="clippath-4">
-      <rect class="st0" x="899" y="726.6" width="28" height="28" transform="translate(-104.62 151.94) rotate(-9)" />
-    </clipPath>
-    <clipPath id="clippath-5">
-      <rect class="st0" x="1942.31" y="139.45" width="268" height="268" transform="translate(-15.94 364.7) rotate(-10)" />
-    </clipPath>
-    <clipPath id="clippath-6">
-      <rect class="st0" x="1382.31" y="716.05" width="64" height="64" transform="translate(-99.61 230.46) rotate(-9)" />
-    </clipPath>
-    <clipPath id="clippath-7">
-      <rect class="st0" x="1666.31" y="716.05" width="64" height="64" transform="translate(-104.1 306.27) rotate(-10)" />
-    </clipPath>
-    <clipPath id="clippath-8">
-      <rect class="st0" x="1865.31" y="734.05" width="28" height="28" transform="translate(-93.88 303.2) rotate(-9)" />
-    </clipPath>
-    <clipPath id="clippath-9">
-      <rect class="st0" x="2171.31" y="734.05" width="28" height="28" transform="translate(-90.12 351.07) rotate(-9)" />
-    </clipPath>
-  </defs>
-  <rect id="Icon_background" class="st15" x="56" y="666.6" width="148" height="148" rx="34" ry="34" />
-        <g id="F_symbol">
-          <g id="F2" data-name="F">
-            <path id="F3" data-name="F" class="st17" d="M110.36,790.58v-101.41h40.57v19.77h-20.17v16.13h19.13v19.53h-19.13v45.98H110.36Z" />
-          </g>
-          <g id="Frame1" data-name="Frame">
-            <rect id="Border1" data-name="Border" class="st17" x="104" y="702.6" width="76" height="76" transform="translate(-114.11 31.33) rotate(-9)" />
-            <rect id="Window1" data-name="Window" class="st16" x="110" y="708.6" width="64" height="64" transform="translate(-114.11 31.33) rotate(-9)" />
-            <g class="st5">
-              <g id="Inside_the_frame1" data-name="Inside_the_frame">
-                <g id="F4" data-name="F">
-                  <path id="F5" data-name="F" class="st19" d="M110.36,790.58v-101.41h40.57v19.77h-20.17v16.13h19.13v19.53h-19.13v45.98H110.36Z" />
-                </g>
-              </g>
-            </g>
-          </g>
-        </g>
-      </svg>
+<svg width="152" height="152" viewBox="0 0 152 152" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="FRAMIQUE Studio - Eclipse">
+<g id="Versions">
+<g id="App icon">
+<g id="Content" clip-path="url(#clip0_15_1914)">
+<g id="FRAMIQUE Studio/Eclipse/Icon" clip-path="url(#clip1_15_1914)">
+<path id="Vector" d="M117.378 0H34.6222C15.5009 0 0 15.5009 0 34.6222V117.378C0 136.499 15.5009 152 34.6222 152H117.378C136.499 152 152 136.499 152 117.378V34.6222C152 15.5009 136.499 0 117.378 0Z" fill="#050407"/>
+<g id="Group">
+<path id="Vector_2" d="M74.3111 144.231C112.927 144.231 144.231 112.927 144.231 74.3111C144.231 35.6954 112.927 4.39111 74.3111 4.39111C35.6954 4.39111 4.39111 35.6954 4.39111 74.3111C4.39111 112.927 35.6954 144.231 74.3111 144.231Z" fill="url(#paint0_radial_15_1914)"/>
+<path id="Vector_3" d="M74.3111 104.711C91.1006 104.711 104.711 91.1006 104.711 74.3111C104.711 57.5217 91.1006 43.9111 74.3111 43.9111C57.5217 43.9111 43.9111 57.5217 43.9111 74.3111C43.9111 91.1006 57.5217 104.711 74.3111 104.711Z" fill="#050407"/>
+<path id="Vector_4" d="M104.711 74.3111C104.711 91.1006 91.1006 104.711 74.3111 104.711C57.5217 104.711 43.9111 91.1006 43.9111 74.3111C43.9111 57.5217 57.5217 43.9111 74.3111 43.9111C91.1006 43.9111 104.711 57.5217 104.711 74.3111Z" stroke-width="0.675556" stroke="#FFE7C9"/>
+<path id="Vector_5" d="M96.1991 115.047C106.609 115.047 115.047 106.609 115.047 96.1991C115.047 85.7896 106.609 77.3511 96.1991 77.3511C85.7896 77.3511 77.3511 85.7896 77.3511 96.1991C77.3511 106.609 85.7896 115.047 96.1991 115.047Z" fill="url(#paint1_radial_15_1914)"/>
+<path id="Vector_6" d="M116.618 116.618L96.9422 95.4223L85.9644 85.9645L95.4222 96.9423L116.618 116.618Z" fill="#FFF3E2"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<radialGradient id="paint0_radial_15_1914" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(74.3111 74.3111) scale(69.92)">
+<stop stop-color="#FF7A2E" stop-opacity="0"/>
+<stop offset="0.4" stop-color="#FF6A1F" stop-opacity="0"/>
+<stop offset="0.437" stop-color="#FFD9A8"/>
+<stop offset="0.47" stop-color="#FF9A4A" stop-opacity="0.75"/>
+<stop offset="0.58" stop-color="#FF4D1C" stop-opacity="0.34"/>
+<stop offset="0.75" stop-color="#8A1FFF" stop-opacity="0.13"/>
+<stop offset="1" stop-color="#3A0FA0" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="paint1_radial_15_1914" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(96.1991 96.1991) scale(18.848)">
+<stop stop-color="white"/>
+<stop offset="0.12" stop-color="#FFF1DC" stop-opacity="0.95"/>
+<stop offset="0.35" stop-color="#FFA45C" stop-opacity="0.45"/>
+<stop offset="1" stop-color="#FF5A1C" stop-opacity="0"/>
+</radialGradient>
+<clipPath id="clip0_15_1914">
+<rect width="152" height="152" fill="white"/>
+</clipPath>
+<clipPath id="clip1_15_1914">
+<rect width="152" height="152" fill="white"/>
+</clipPath>
+</defs>
+</svg>
