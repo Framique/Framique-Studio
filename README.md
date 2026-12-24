@@ -20,7 +20,7 @@ Hosted on Cloudflare Pages, connected to this repository. Settings:
 | Build command | empty |
 | Build output directory | `site` |
 
-Every change saved to `main` goes live by itself.
+Every change saved to `main` goes live by itself. Files in `assets/` are remembered for a week, so when you change `site.js`, also raise the number in `site.js?v=2` in `index.html`.
 
 ## Security rules
 
