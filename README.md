@@ -1,8 +1,27 @@
-# framique.io
+# FRAMIQUE website
 
-The FRAMIQUE website: Frame Editor and FrameFlow. This repository is private.
+The FRAMIQUE website: Frame Editor and FrameFlow. This repository is public, so keep nothing secret in it.
 
-- `site/` is everything that goes online: `index.html` (the whole one-page site), `404.html` (shown for a wrong address) and `assets/` (logo, app icon, tagline).
-- Anything outside `site/`, like this file, stays private.
+- `site/` is everything that goes online:
+  - `index.html`: the whole one-page site
+  - `404.html`: shown for a wrong address
+  - `assets/`: logo, app icon, tagline, the share picture (`share.png`), the site's script (`site.js`) and the Archivo font (`fonts/`, with its licence)
+  - `_headers`: security and caching rules
+  - `robots.txt` and `sitemap.xml`: for search engines
 
-Hosted with Netlify, connected to this repository: `netlify.toml` tells it to put the `site/` folder online, with nothing to build. Every change saved to the `main` branch goes live by itself.
+## Hosting
+
+Hosted on Cloudflare Pages, connected to this repository. Settings:
+
+| Setting | Value |
+|---|---|
+| Production branch | `main` |
+| Framework preset | None |
+| Build command | empty |
+| Build output directory | `site` |
+
+Every change saved to `main` goes live by itself.
+
+## Security rules
+
+`site/_headers` only lets the page run its own script (`assets/site.js`) and load its own files. The one outside address it may read is the FrameFlow release file on `raw.githubusercontent.com`, for the "What's new" box. If you add a script, font or picture from another website, add its address to the `Content-Security-Policy` line, or it will be blocked.
