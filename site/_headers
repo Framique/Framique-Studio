@@ -15,7 +15,9 @@
   Cache-Control: public, max-age=31536000, immutable
 
 /assets/site.js
-  Cache-Control: public, max-age=300
+  ! Cache-Control
+  Cache-Control: no-cache
 
 /assets/account.js
-  Cache-Control: public, max-age=300
+  ! Cache-Control
+  Cache-Control: no-cache

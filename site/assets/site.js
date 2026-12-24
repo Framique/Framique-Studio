@@ -304,17 +304,17 @@ if(location.hostname==='framiquestudio.com'&&!navigator.webdriver&&!navigator.gl
  if(AC&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
   let ctx=null,noise=null,last=0;
   const unlock=()=>{if(!ctx){ctx=new AC();const n=ctx.createBuffer(1,ctx.sampleRate*.5,ctx.sampleRate),d=n.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;noise=n}if(ctx.state==='suspended')ctx.resume()};
-  ['pointerdown','keydown','touchstart'].forEach(ev=>addEventListener(ev,unlock,{passive:true}));
+  ['pointerdown','pointerup','mousedown','click','keydown','touchend'].forEach(ev=>addEventListener(ev,unlock,{passive:true,capture:true}));
   const whoosh=(back)=>{
    if(!ctx||ctx.state!=='running')return;const t=ctx.currentTime;if(t-last<.12)return;last=t;
-   const len=back?.22:.3,vol=back?.05:.09;
+   const len=back?.24:.32,vol=back?.55:1;
    const src=ctx.createBufferSource();src.buffer=noise;
    const f=ctx.createBiquadFilter();f.type='bandpass';f.Q.value=1.4;
    f.frequency.setValueAtTime(back?2200:500,t);f.frequency.exponentialRampToValueAtTime(back?600:2600,t+len);
    const g=ctx.createGain();g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+len*.45);g.gain.exponentialRampToValueAtTime(.0001,t+len);
    src.connect(f).connect(g).connect(ctx.destination);src.start(t);src.stop(t+len+.02);
    if(!back){const o=ctx.createOscillator(),og=ctx.createGain();o.type='triangle';o.frequency.setValueAtTime(900,t+len*.8);o.frequency.exponentialRampToValueAtTime(320,t+len*.8+.05);
-    og.gain.setValueAtTime(.0001,t+len*.8);og.gain.exponentialRampToValueAtTime(.035,t+len*.8+.005);og.gain.exponentialRampToValueAtTime(.0001,t+len*.8+.07);
+    og.gain.setValueAtTime(.0001,t+len*.8);og.gain.exponentialRampToValueAtTime(.25,t+len*.8+.005);og.gain.exponentialRampToValueAtTime(.0001,t+len*.8+.07);
     o.connect(og).connect(ctx.destination);o.start(t+len*.8);o.stop(t+len*.8+.08)}
   };
   const hover=matchMedia('(hover: hover)');
