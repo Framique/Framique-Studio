@@ -33,7 +33,7 @@
     try {
       const headers = {apikey: KEY, 'Content-Type': 'application/json'};
       if (token) headers.Authorization = 'Bearer ' + token;
-      r = await fetch(URL_ + path, {method, headers, body: body ? JSON.stringify(body) : undefined, credentials: 'omit', referrerPolicy: 'no-referrer', keepalive: path.startsWith('/rest/')});
+      r = await fetch(URL_ + path, {method, headers, body: body ? JSON.stringify(body) : undefined, credentials: 'omit', referrerPolicy: 'no-referrer'});
       const t = await r.text(); j = t ? JSON.parse(t) : {};
     } catch (_) { throw {offline: true, message: "Couldn't connect. Check your internet connection and try again."}; }
     if (!r.ok) throw {code: j.error_code || j.code || '', status: r.status, message: MESSAGES[j.error_code] || 'Something went wrong. Please try again.'};
