@@ -21,3 +21,7 @@
 /assets/account.js
   ! Cache-Control
   Cache-Control: no-cache
+
+/assets/motion.js
+  ! Cache-Control
+  Cache-Control: no-cache
