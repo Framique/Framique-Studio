@@ -33,7 +33,7 @@
     try {
       const headers = {apikey: KEY, 'Content-Type': 'application/json'};
       if (token) headers.Authorization = 'Bearer ' + token;
-      r = await fetch(URL_ + path, {method, headers, body: body ? JSON.stringify(body) : undefined, credentials: 'omit', referrerPolicy: 'no-referrer'});
+      r = await fetch(URL_ + path, {method, headers, body: body ? JSON.stringify(body) : undefined, credentials: 'omit', referrerPolicy: 'no-referrer', keepalive: path.startsWith('/rest/')});
       const t = await r.text(); j = t ? JSON.parse(t) : {};
     } catch (_) { throw {offline: true, message: "Couldn't connect. Check your internet connection and try again."}; }
     if (!r.ok) throw {code: j.error_code || j.code || '', status: r.status, message: MESSAGES[j.error_code] || 'Something went wrong. Please try again.'};
@@ -138,7 +138,8 @@
     if (!t) { pending = a; open(); return; }
     const file = decodeURIComponent(a.href.split('/').pop()).slice(0, 200);
     // Note the download for the admin list; never hold the download up for it.
-    request('/rest/v1/downloads', {file, platform: (a.dataset.os || 'all').slice(0, 20)}, t).catch(() => {});
+    // Note the download for the admin list first (a short wait at most), so starting the download can't cancel it.
+    await Promise.race([request('/rest/v1/downloads', {file, platform: (a.dataset.os || 'all').slice(0, 20)}, t).catch(() => {}), new Promise(r => setTimeout(r, 1500))]);
     if (a.target === '_blank') window.open(a.href, '_blank', 'noopener');
     else location.href = a.href;
   }
