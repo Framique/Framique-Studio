@@ -282,7 +282,7 @@ document.querySelectorAll('.wt').forEach(box=>{
     if(!d||typeof d.version!=='string'||!/^\d+(\.\d+){1,3}$/.test(d.version)||typeof d.notes!=='string')return;
     const notes=d.notes.split('\n').map(l=>l.replace(/^\s*[-*]\s*/,'').trim()).filter(Boolean).slice(0,6).map(l=>l.slice(0,160));
     if(!notes.length)return;
-    ver.textContent={'0.6.9':'0.6.8.1','0.6.10':'0.6.8.2'}[d.version]||d.version;
+    ver.textContent={'0.6.9':'0.6.8.1','0.6.10':'0.6.8.2','0.6.11':'0.6.10'}[d.version]||d.version;
     list.replaceChildren(...notes.map(t=>{const li=document.createElement('li');li.textContent=t;return li}));
    }).catch(()=>{});
  }
