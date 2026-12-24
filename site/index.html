@@ -535,7 +535,7 @@ mark{background:#fde68a;color:inherit;border-radius:3px;padding:0 1px}
 .dlc .dlc-how{font-size:14px;color:rgba(255,255,255,.65);margin-top:14px}
 .dlc .dlc-how b{color:#fff;font-weight:500}
 .dlc-btns{display:flex;flex-direction:column;gap:10px}
-.dlb{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#fff;text-decoration:none;transition:background .2s,transform .2s,border-color .2s}
+.dlb{font:inherit;text-align:left;display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#fff;text-decoration:none;transition:background .2s,transform .2s,border-color .2s}
 .dlb:hover{background:rgba(255,255,255,.14);transform:translateY(-1px)}
 .dlb svg{flex:none;width:22px;height:22px}
 .dlb span{flex:1}
@@ -552,6 +552,8 @@ mark{background:#fde68a;color:inherit;border-radius:3px;padding:0 1px}
 .dlc-all{font-size:14px;color:#cbb5ff;margin-top:4px;text-decoration:underline;text-underline-offset:3px}
 .dlc-all:hover{color:#fff}
 @media(max-width:860px){.dlc{grid-template-columns:1fr}}
+.dlb.off,.dlb.off:hover{cursor:default;background:rgba(255,255,255,.08);transform:none}
+.dlc .dlc-btns{justify-content:center}
 
 ::selection{background:#1c0a3e;color:#fff}
 .cover ::selection,.wt-stage ::selection,.back ::selection,.fres ::selection,footer ::selection{background:#6d3fe0;color:#fff}
@@ -797,6 +799,17 @@ mark{background:#fde68a;color:inherit;border-radius:3px;padding:0 1px}
   <span class="eyebrow">App 01</span>
   <h2 id="fe-h">Frame Editor</h2>
   <p class="lead">Frame Editor writes out every word of your recording. Delete a sentence in the text and it's cut from the video. When you're happy, it sends the cut to Premiere Pro as a normal sequence.</p>
+
+  <div class="dlc" id="fe-download" style="margin-bottom:28px">
+    <div class="dlc-tx">
+      <span class="k">Early version</span>
+      <h3>Frame Editor Lab</h3>
+      <p>The early test version of Frame Editor, for Mac and Windows. It isn't ready to download yet.</p>
+    </div>
+    <div class="dlc-btns">
+      <button type="button" class="dlb off" disabled><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M8 15h8"/></svg><span><b>Frame Editor Lab</b><small>Coming soon</small></span></button>
+    </div>
+  </div>
 
   <div class="split">
     <div class="tx">
