@@ -214,6 +214,13 @@ footer .legal{margin-top:28px;font-size:13px;color:var(--mute);display:flex;flex
 /* ---------- interactive details ---------- */
 .prog{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(0)}
 nav a.on{background:#1c0a3e;color:#fff}
+.sndbtn{position:fixed;left:20px;bottom:20px;z-index:40;display:flex;align-items:center;gap:8px;height:44px;padding:0 16px 0 14px;border-radius:999px;border:1px solid var(--line2);background:#fff;color:var(--ink);font:inherit;font-size:14px;font-weight:500;cursor:pointer;box-shadow:0 10px 30px -14px rgba(28,10,62,.45)}
+.sndbtn:hover{background:var(--panel)}
+.sndbtn svg{width:20px;height:20px}
+.sndbtn .x{display:none}
+.sndbtn[aria-pressed=false] .w1,.sndbtn[aria-pressed=false] .w2{display:none}
+.sndbtn[aria-pressed=false] .x{display:inline}
+@media (max-width:600px){.sndbtn span{display:none}.sndbtn{padding:0 12px}}
 .totop{position:fixed;right:20px;bottom:20px;width:48px;height:48px;border-radius:50%;background:#1c0a3e;color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px -10px rgba(0,0,0,.45);opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .25s,transform .25s;z-index:30}
 .totop.show{opacity:1;transform:none;pointer-events:auto}
 .totop svg{width:18px;height:18px}
@@ -1109,6 +1116,7 @@ mark{background:#fde68a;color:inherit;border-radius:3px;padding:0 1px}
 </div>
 </main>
 
+<button type="button" class="sndbtn" id="sndbtn" aria-pressed="true" aria-label="Card sounds on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path class="w1" d="M15.5 8.5a5 5 0 0 1 0 7"/><path class="w2" d="M18.5 5.5a9 9 0 0 1 0 13"/><path class="x" d="m16 9 6 6m0-6-6 6"/></svg><span>Sound</span></button>
 <a class="totop" id="totop" href="#top" aria-label="Back to top"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 13V3M4 7l4-4 4 4"/></svg></a>
 
 <footer>
@@ -1122,7 +1130,7 @@ mark{background:#fde68a;color:inherit;border-radius:3px;padding:0 1px}
   </div>
 </footer>
 
-<script src="/assets/site.js?v=3" defer></script>
+<script src="/assets/site.js?v=4" defer></script>
 <dialog class="acct" id="acct" aria-labelledby="acct-t">
   <form id="acct-f" novalidate>
     <button class="x" type="button" id="acct-x" aria-label="Close">×</button>

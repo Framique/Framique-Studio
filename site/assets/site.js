@@ -301,12 +301,13 @@ if(location.hostname==='framiquestudio.com'&&!navigator.webdriver&&!navigator.gl
    Browsers only allow sound after the visitor's first click, tap or key press on the page. */
 {
  const AC=window.AudioContext||window.webkitAudioContext;
- if(AC&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
-  let ctx=null,noise=null,last=0;
+ const sb=document.getElementById('sndbtn');
+ if(!AC){if(sb)sb.hidden=true}else{
+  let ctx=null,noise=null,last=-1,on=true,heard=false;try{on=localStorage.getItem('fq-sound')!=='off'}catch(e){}
   const unlock=()=>{if(!ctx){ctx=new AC();const n=ctx.createBuffer(1,ctx.sampleRate*.5,ctx.sampleRate),d=n.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;noise=n}if(ctx.state==='suspended')ctx.resume()};
   ['pointerdown','pointerup','mousedown','click','keydown','touchend'].forEach(ev=>addEventListener(ev,unlock,{passive:true,capture:true}));
   const whoosh=(back)=>{
-   if(!ctx||ctx.state!=='running')return;const t=ctx.currentTime;if(t-last<.12)return;last=t;
+   if(!on||!ctx||ctx.state!=='running')return;const t=ctx.currentTime;if(t-last<.12)return;last=t;heard=true;
    const len=back?.24:.32,vol=back?.55:1;
    const src=ctx.createBufferSource();src.buffer=noise;
    const f=ctx.createBiquadFilter();f.type='bandpass';f.Q.value=1.4;
@@ -323,6 +324,8 @@ if(location.hostname==='framiquestudio.com'&&!navigator.webdriver&&!navigator.gl
    fg.addEventListener('pointerout',e=>{if(!hover.matches||e.pointerType!=='mouse')return;const c=e.target.closest('.fg>div');if(c&&!c.contains(e.relatedTarget))whoosh(true)});
   });
   document.addEventListener('click',e=>{const f=e.target.closest('.flip');if(f&&!hover.matches){unlock();whoosh(f.getAttribute('aria-pressed')!=='true')}});
+  const showBtn=()=>{if(!sb)return;sb.setAttribute('aria-pressed',on);sb.setAttribute('aria-label',on?'Card sounds on':'Card sounds off')};showBtn();
+  if(sb)sb.addEventListener('click',async()=>{if(!(on&&!heard)){on=!on;try{localStorage.setItem('fq-sound',on?'on':'off')}catch(e){}showBtn()}if(on){unlock();try{await ctx.resume()}catch(e){}last=-1;whoosh(false)}});
   document.addEventListener('focusin',e=>{if(e.target.matches&&e.target.matches('.flip:focus-visible'))whoosh(false)});
  }
 }
