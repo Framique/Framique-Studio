@@ -84,6 +84,15 @@ nav a:hover{background:#e9dfff}
 .toc li a svg{width:18px;height:18px;flex:none}
 .toc li a span{margin-left:auto;font-size:13px;color:var(--mute)}
 .toc .note{margin-top:auto;padding-top:22px;font-size:14px;color:var(--mute)}
+.toc.info .ap{margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+.toc.info .ap-h{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.toc.info h3{font-size:20px;font-weight:500}
+.toc.info .st{font-size:12px;font-weight:500;padding:3px 10px;border-radius:999px;background:var(--panel);color:var(--ink);white-space:nowrap}
+.toc.info .st.on{background:var(--accent);color:var(--ink)}
+.toc.info .ap p{margin-top:8px;font-size:14.5px;color:var(--text)}
+.toc.info .ap ul{list-style:none;margin-top:10px}
+.toc.info .ap li{display:flex;gap:10px;font-size:13.5px;color:var(--mute);padding:5px 0}
+.toc.info .ap li b{flex:none;width:84px;font-weight:500;color:var(--ink)}
 
 /* split cards (text left, art right) */
 .split{display:grid;grid-template-columns:1fr 1fr;background:var(--card);border-radius:var(--r);overflow:hidden;margin-top:28px}
@@ -778,18 +787,28 @@ mark{background:#fde68a;color:inherit;border-radius:3px;padding:0 1px}
         <div><dt>Uploads</dt><dd>0</dd></div>
       </dl>
     </div>
-    <div class="toc">
-      <h2>On this page</h2>
-      <ul>
-        <li><a href="#finder"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>Which app do I need?<span>2 questions</span></a></li>
-        <li><a href="#frameflow"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>FrameFlow<span>11 features</span></a></li>
-        <li><a href="#frame-editor"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>Frame Editor<span>9 features</span></a></li>
-        <li><a href="#compare"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>The two apps at a glance</a></li>
-        <li><a href="#privacy"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>Your footage stays with you</a></li>
-        <li><a href="#roadmap"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>Plans and roadmap</a></li>
-        <li><a href="#faq"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>Common questions</a></li>
-      </ul>
-      <p class="note">Two apps that do the slow parts of editing, so you can spend your time on the story.</p>
+    <div class="toc info">
+      <h2>The apps</h2>
+      <article class="ap">
+        <div class="ap-h"><h3>FrameFlow</h3><span class="st on">Out now</span></div>
+        <p>Converts the files your camera shoots into the format you need. Pick the camera and where the file is going, and it chooses the format, quality and audio.</p>
+        <ul>
+          <li><b>Runs on</b>Mac with Apple chip and Windows</li>
+          <li><b>Also does</b>Downloads videos from a link</li>
+          <li><b>Account</b>Free FrameFlow account</li>
+          <li><b>Updates</b>Install inside the app</li>
+        </ul>
+      </article>
+      <article class="ap">
+        <div class="ap-h"><h3>Frame Editor</h3><span class="st">In testing</span></div>
+        <p>Cuts podcasts and interviews as you edit their transcript: delete a sentence in the text and it's cut from the video.</p>
+        <ul>
+          <li><b>Removes</b>Long pauses and filler words</li>
+          <li><b>Languages</b>Telugu and English</li>
+          <li><b>Works with</b>Premiere Pro, SRT captions</li>
+        </ul>
+      </article>
+      <p class="note">Both apps run on your own computer. Your footage is never uploaded.</p>
     </div>
   </div>
 </section>
