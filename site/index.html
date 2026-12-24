@@ -890,14 +890,14 @@ mark{background:#fde68a;color:inherit;border-radius:3px;padding:0 1px}
 <section class="panel" id="frameflow" aria-labelledby="ff-h">
   <span class="eyebrow">App 02</span>
   <h2 id="ff-h">FrameFlow</h2>
-  <p class="lead">FrameFlow is a native app for macOS and Windows. Choose the camera the footage came from and where the file is going, and it picks the format, quality and audio for you. It also makes editing proxies and downloads videos from a link.</p>
+  <p class="lead">FrameFlow is a native app for macOS and Windows. Choose the camera the footage came from and where the file is going, and it picks the format, quality and audio for you. It also makes editing proxies and downloads videos from a link. You sign in with a free FrameFlow account.</p>
 
   <div class="dlc" id="ff-download">
     <div class="dlc-tx">
       <span class="k">Download</span>
       <h3>Get FrameFlow</h3>
       <p>For Mac and Windows. Pick the file for your computer.</p>
-      <p class="dlc-how"><b>Mac:</b> open the file and drag FrameFlow into Applications. The first time, right-click FrameFlow and choose Open.<br><b>Windows:</b> run the setup file.</p>
+      <p class="dlc-how"><b>Mac:</b> open the file and drag FrameFlow into Applications. The first time, right-click FrameFlow and choose Open. Then create your account or sign in.<br><b>Windows:</b> run the setup file.</p>
     </div>
     <div class="dlc-btns">
       <a class="dlb" data-os="mac-arm" href="https://github.com/Framique/FrameFlow-Downloads/releases/latest/download/FrameFlow-Mac-AppleSilicon.dmg"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg><span><b>Mac with Apple chip</b><small>M1, M2, M3 or M4 · .dmg</small></span><em>Suggested for you</em></a>
@@ -915,6 +915,8 @@ mark{background:#fde68a;color:inherit;border-radius:3px;padding:0 1px}
         <li>Presets for Sony, Canon, Panasonic, Fujifilm, GoPro, DJI and iPhone.</li>
         <li>Each file can go to its own format.</li>
         <li>Every job is kept in History.</li>
+        <li>New: a free account with password reset, and an Account page to change your username or delete your account.</li>
+        <li>New: a window tells you what changed in an update. From the version after 0.6.8 you can install it inside the app.</li>
       </ul>
     </div>
     <div class="art demo" id="ff-demo">
@@ -990,10 +992,16 @@ mark{background:#fde68a;color:inherit;border-radius:3px;padding:0 1px}
   <div class="tc">
     <h2>Your footage stays on your computer.</h2>
     <div class="three">
-      <div><strong>No uploads</strong><p>Transcription, cutting and conversion all happen on your computer. Nothing leaves it unless you export it.</p></div>
+      <div><strong>No uploads</strong><p>Transcription, cutting and conversion all happen on your computer. Your footage and files are never uploaded.</p></div>
       <div><strong>Your editor</strong><p>Frame Editor hands the cut to Premiere Pro, so you keep your own effects, color and finishing.</p></div>
       <div><strong>Your language</strong><p>Frame Editor transcribes Telugu, English, and the two mixed in one sentence.</p></div>
     </div>
+  </div>
+  <div class="tc">
+    <h2>FrameFlow accounts and error reports</h2>
+    <p style="margin-top:16px">FrameFlow asks you to sign in. We store your username, email and sign-in dates to run your account.</p>
+    <p style="margin-top:12px">Error reports are optional and you can turn them off. They include your account email, the error, the settings used, the app version, your system and an ID for your copy of the app, plus anything you type as feedback. File names, folders, links and videos are never sent.</p>
+    <p style="margin-top:12px">You can delete your account inside the app. We ask why, and keep that reason without your name or email.</p>
   </div>
   <div class="tc alt">
     <h2>Frame Editor is still being built</h2>
@@ -1090,13 +1098,14 @@ $('log').innerHTML=[['Frame Editor','Testing','The editor works end to end. We\'
  .map(([n,t,d,at])=>`<div class="tr-row"><b>${n}</b><span class="st-tag">${t}</span><p>${d}</p><div class="track" role="img" aria-label="${n}: stage ${at+1} of 5, ${t}">${stages.map((_,i)=>`<i class="${i<at?'on':i===at?'now':''}"></i>`).join('')}</div><div class="tl" aria-hidden="true">${stages.map(s=>`<span>${s}</span>`).join('')}</div></div>`).join('');
 $('rm').innerHTML=[
  ['Now','In progress',[['Frame Editor','Testing how finished cuts arrive inside Premiere Pro, with every edit in place.'],['FrameFlow','Out now for Mac and Windows. Download it from the FrameFlow section.']]],
- ['Next','Coming up',[['Frame Editor','Wider testing on real podcasts and interviews, in Telugu and English.'],['FrameFlow','Signed installers so Mac and Windows open FrameFlow without a warning. A pop-up tells you when a new version arrives.']]],
+ ['Next','Coming up',[['Frame Editor','Wider testing on real podcasts and interviews, in Telugu and English.'],['FrameFlow','Signed installers so Mac and Windows open FrameFlow without a warning.']]],
  ['Later','Planned',[['Frame Editor','First public release.'],['FrameFlow','More camera presets.']]]
 ].map(([h,t,items])=>`<div class="col"><div class="ch"><b>${h}</b><span>${t}</span></div>${items.map(([a,d])=>`<div class="it"><h4>${a}</h4><p>${d}</p></div>`).join('')}</div>`).join('');
 const qs=[
  ['What is the difference between the two apps?','Frame Editor cuts your recordings: it removes silences and filler words and sends the edit to Premiere Pro. FrameFlow converts files from one format to another. Many people will use FrameFlow first, then edit in Frame Editor.'],
  ['Do I need Premiere Pro?','Frame Editor is built to hand its cut to Premiere Pro, so you\'ll want it for the finishing work. FrameFlow doesn\'t need any other app.'],
  ['Which computers do they run on?','Frame Editor runs on a recent Mac, and Apple silicon works best because transcription runs on your own computer. FrameFlow runs on both macOS and Windows.'],
+ ['Do I need an account for FrameFlow?','Yes. It is free. You sign in with your email, and you can reset your password or delete your account from inside the app.'],
  ['Are my files uploaded anywhere?','No. Transcription, cutting and conversion all happen on your own computer.'],
  ['Does Frame Editor work with Telugu?','Yes. It transcribes Telugu, English, and the two mixed together.'],
  ['Which cameras does FrameFlow support?','It has presets for Sony, Canon, Panasonic, Fujifilm, GoPro, DJI and iPhone, and it can convert files from other cameras too.'],
