@@ -285,3 +285,17 @@ if(location.hostname==='framiquestudio.com'&&!navigator.webdriver&&!navigator.gl
  document.addEventListener('click',e=>{const a=e.target.closest('#ff-download a');if(a)count({'mac-arm':'mac',win:'windows'}[a.dataset.os]||'github')});
 }
 
+
+/* FrameFlow film: plays muted on its own while it is on screen */
+{
+ const v=document.querySelector('.film video');
+ if(v&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){
+  v.muted=true;let byUser=false;
+  v.addEventListener('pause',()=>{if(!v.dataset.auto)byUser=true;delete v.dataset.auto});
+  v.addEventListener('play',()=>{byUser=false});
+  new IntersectionObserver(es=>es.forEach(e=>{
+   if(e.isIntersecting){if(!byUser&&v.paused)v.play().catch(()=>{})}
+   else if(!v.paused){v.dataset.auto=1;v.pause()}
+  }),{threshold:.5}).observe(v);
+ }
+}
