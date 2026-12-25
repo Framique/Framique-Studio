@@ -293,7 +293,10 @@ if(location.hostname==='framiquestudio.com'&&!navigator.webdriver&&!navigator.gl
  const v=document.querySelector('.film video');
  if(v&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){
   let byUser=false,autoMuted=false;
-  const unmute=()=>{if(autoMuted){autoMuted=false;v.muted=false}};
+  let grace=0;
+  const unmute=()=>{if(!autoMuted)return;autoMuted=false;v.muted=false;grace=Date.now()+600};
+  /* if that first click was on the video's own sound button, the button would mute it straight back: keep the sound on */
+  v.addEventListener('volumechange',()=>{if(v.muted&&Date.now()<grace){grace=0;v.muted=false}});
   ['pointerdown','keydown'].forEach(t=>document.addEventListener(t,unmute,{once:true,capture:true}));
   const start=()=>{v.muted=!autoMuted?false:true;v.play().catch(()=>{autoMuted=true;v.muted=true;v.play().catch(()=>{})})};
   v.addEventListener('pause',()=>{if(!v.dataset.auto)byUser=true;delete v.dataset.auto});
