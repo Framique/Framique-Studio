@@ -536,6 +536,9 @@ input[type=range]{width:100%;margin-top:10px;accent-color:var(--accent);height:2
 mark{background:#fde68a;color:inherit;border-radius:3px;padding:0 1px}
 
 /* FrameFlow download card */
+.film{margin:26px 0 28px}
+.film video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:var(--r);background:#050407}
+.film figcaption{margin-top:10px;font-size:14px;color:var(--mute);max-width:70ch}
 .dlc{display:grid;grid-template-columns:1fr 1.1fr;gap:24px;margin-top:20px;background:#050407;color:#fff;border-radius:var(--r);padding:clamp(22px,3vw,36px);position:relative;overflow:hidden;isolation:isolate}
 .dlc::before{content:"";position:absolute;right:-10%;top:-40%;width:60%;height:140%;background:radial-gradient(closest-side,rgba(255,77,28,.3),transparent);z-index:-1}
 .dlc .k{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#ffd9a8}
@@ -688,6 +691,13 @@ mark{background:#fde68a;color:inherit;border-radius:3px;padding:0 1px}
   <span class="eyebrow">App 01</span>
   <h2 id="ff-h">FrameFlow</h2>
   <p class="lead">FrameFlow is a native app for macOS and Windows. Choose the camera the footage came from and where the file is going, and it picks the format, quality and audio for you. It also downloads videos from a link. You sign in with a free FrameFlow account.</p>
+
+  <figure class="film">
+    <video controls playsinline preload="none" poster="assets/frameflow-film.jpg" width="1920" height="1080" aria-label="FrameFlow in one minute: what it does with your camera files">
+      <source src="assets/frameflow-film.mp4" type="video/mp4">
+    </video>
+    <figcaption>FrameFlow in one minute: drop in clips from any camera, pick where they're going, and get every version you need. Your files never leave your computer.</figcaption>
+  </figure>
 
   <div class="dlc" id="ff-download">
     <div class="dlc-tx">
