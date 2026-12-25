@@ -286,15 +286,20 @@ if(location.hostname==='framiquestudio.com'&&!navigator.webdriver&&!navigator.gl
 }
 
 
-/* FrameFlow film: plays muted on its own while it is on screen */
+/* FrameFlow film: plays on its own, with sound, while it is on screen.
+   Browsers refuse sound before the visitor has clicked or tapped the page,
+   so then it plays muted and the sound comes on at their first click or tap. */
 {
  const v=document.querySelector('.film video');
  if(v&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){
-  v.muted=true;let byUser=false;
+  let byUser=false,autoMuted=false;
+  const unmute=()=>{if(autoMuted){autoMuted=false;v.muted=false}};
+  ['pointerdown','keydown'].forEach(t=>document.addEventListener(t,unmute,{once:true,capture:true}));
+  const start=()=>{v.muted=!autoMuted?false:true;v.play().catch(()=>{autoMuted=true;v.muted=true;v.play().catch(()=>{})})};
   v.addEventListener('pause',()=>{if(!v.dataset.auto)byUser=true;delete v.dataset.auto});
   v.addEventListener('play',()=>{byUser=false});
   new IntersectionObserver(es=>es.forEach(e=>{
-   if(e.isIntersecting){if(!byUser&&v.paused)v.play().catch(()=>{})}
+   if(e.isIntersecting){if(!byUser&&v.paused)start()}
    else if(!v.paused){v.dataset.auto=1;v.pause()}
   }),{threshold:.5}).observe(v);
  }
